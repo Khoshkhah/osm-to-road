@@ -2,7 +2,7 @@
 
 A high-performance Python pipeline to convert OpenStreetMap (OSM) PBF data into a structured road network compatible with C++ routing engines. It features H3 spatial indexing, turn restriction handling, and PBF filtering.
 
-## 🚀 Key Features
+## Key Features
 
 *   **Config-Driven Pipeline**: Manage multiple datasets easily using `config/config.yaml`.
 *   **PBF Filtering**: High-performance clipping of large OSM files using `osmium-tool`.
@@ -10,6 +10,7 @@ A high-performance Python pipeline to convert OpenStreetMap (OSM) PBF data into 
 *   **H3 Spatial Indexing**: Level 15 H3 indexing for every road segment.
 *   **Visual Feedback**: Interactive `tqdm` progress bars and timestamped logging.
 *   **Auto-Indexing**: Sequential `edge_index` generation for rapid C++ graph loading.
+
 
 ---
 
@@ -56,7 +57,7 @@ python main.py --config config/config.yaml
 
 ---
 
-## 📁 Output Data Structure
+## Output Data Structure
 
 The pipeline generates the following files in the `output_dir`:
 
@@ -67,12 +68,12 @@ The pipeline generates the following files in the `output_dir`:
 
 ---
 
-## 📊 Logging
+## Logging
 Logs are automatically saved to the `logs/` folder:
 *   `logs/pipeline.log`: Main conversion details.
 *   `logs/filter.log`: PBF filtering details.
 
 ---
 
-## 🤝 Contributing
+## Contributing
 Contributions are welcome! Please ensure you update the `requirements.txt` if you add new dependencies.
