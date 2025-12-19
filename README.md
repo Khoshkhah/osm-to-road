@@ -14,7 +14,7 @@ A high-performance Python pipeline to convert OpenStreetMap (OSM) PBF data into 
 
 ---
 
-## 🛠️ Installation
+## Installation
 
 ### 1. System Dependencies
 Install `osmium-tool` for PBF filtering:
@@ -31,7 +31,7 @@ pip install -r requirements.txt
 
 ---
 
-## 📖 Usage
+## Usage
 
 ### 1. Filtering a PBF (Optional)
 If you have a large PBF (e.g., Kentucky) and want to clip it to a specific district (e.g., Somerset):
